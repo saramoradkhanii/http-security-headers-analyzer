@@ -1,0 +1,125 @@
+.about {
+  padding: 32px 0 8px;
+}
+
+.about h1 {
+  font-size: clamp(26px, 4vw, 34px);
+  margin-bottom: 8px;
+}
+
+.about__intro {
+  max-width: 620px;
+  margin-bottom: 24px;
+  color: var(--color-text-secondary);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+.about__card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.about__check {
+  display: flex;
+  gap: 14px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about__check:last-child {
+  border-bottom: 0;
+}
+
+.about__number {
+  flex-shrink: 0;
+  width: 32px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--color-highlight);
+  color: var(--color-link);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  display: grid;
+  place-items: center;
+}
+
+.about__check h3 {
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.about__check p {
+  color: var(--color-text-secondary);
+}
+
+.about__status {
+  padding: 22px;
+}
+
+.about__status h2 {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.about__status > p {
+  margin: 6px 0 14px;
+  color: var(--color-text-secondary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge--present {
+  background: var(--status-present-bg);
+  color: var(--status-present-text);
+}
+.badge--weak {
+  background: var(--status-weak-bg);
+  color: var(--status-weak-text);
+}
+.badge--missing {
+  background: var(--status-missing-bg);
+  color: var(--status-missing-text);
+}
+.badge--na {
+  background: var(--status-na-bg);
+  color: var(--status-na-text);
+}
+
+.about__note {
+  margin-top: 8px;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-highlight);
+}
+
+.about__note h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.about__note p {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 800px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+}
