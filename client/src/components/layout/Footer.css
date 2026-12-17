@@ -1,29 +1,50 @@
+/* بخش بیرونی تمام عرض صفحه است */
 .site-footer {
-  max-width: 1000px;
-  margin: 48px auto 0;
-  padding: 0 20px 32px;
+  margin-top: 24px;
+ 
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
 }
 
+/* عرض داخلی دقیقاً مثل هدر است (۱۲۰۰ پیکسل) تا لبه‌ها هم‌تراز شوند */
 .site-footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 20px;
   display: flex;
   align-items: flex-start;
-  gap: 12px;
-  padding-top: 24px;
-  border-top: 1px solid var(--color-border);
+  justify-content: space-between; /* یک بخش چپ، یک بخش راست */
+  gap: 24px;
   font-size: 14px;
   color: var(--color-text-secondary);
 }
 
-.site-footer__icon {
-  flex-shrink: 0;
-  margin-top: 4px;
+.site-footer__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 720px;
 }
 
+.site-footer__icon {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* نام سازنده در یک خط می‌ماند و نمی‌شکند */
 .site-footer__credit {
-  margin-top: 8px;
+  white-space: nowrap;
 }
 
 .site-footer__credit strong {
   color: var(--color-text);
   font-weight: 600;
+}
+
+/* در موبایل دو بخش زیر هم می‌روند */
+@media (max-width: 720px) {
+  .site-footer__inner {
+    flex-direction: column;
+    gap: 10px;
+  }
 }

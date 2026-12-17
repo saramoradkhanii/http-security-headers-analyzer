@@ -36,3 +36,9 @@ input {
 a {
   color: inherit;
 }
+/* کل برنامه حداقل به اندازه‌ی ارتفاع صفحه است و ستونی چیده می‌شود */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

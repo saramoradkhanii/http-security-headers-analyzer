@@ -117,7 +117,20 @@
   font-size: 14px;
   color: var(--color-text-secondary);
 }
+.about__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  color: var(--color-link);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
 
+.about__back:hover {
+  color: var(--color-text);
+}
 @media (max-width: 800px) {
   .about__grid {
     grid-template-columns: 1fr;

@@ -9,6 +9,7 @@ function App() {
   return (
     <>
       <Header />
+      {/* محتوای اصلی صفحه */}
       <main className="page">
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -16,6 +17,7 @@ function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
+      {/* فوتر بیرون از main است تا تمام عرض صفحه را بگیرد */}
       <Footer />
     </>
   );

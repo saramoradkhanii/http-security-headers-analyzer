@@ -1,9 +1,10 @@
 .page {
+  flex: 1; /* تمام فضای خالی بین هدر و فوتر را پر می‌کند و فوتر را پایین می‌راند */
+  width: 100%;
   max-width: 1000px;
   margin: 0 auto;
   padding: 0 20px;
 }
-
 .hero {
   padding: 32px 0 24px;
   text-align: center;

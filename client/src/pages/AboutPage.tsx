@@ -1,6 +1,6 @@
-import { Check, TriangleAlert, X, Minus } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowLeft, Check, TriangleAlert, X, Minus } from "lucide-react";
 import "./AboutPage.css";
-
 const CHECKS = [
   {
     title: "Content-Security-Policy",
@@ -31,6 +31,9 @@ const CHECKS = [
 function AboutPage() {
   return (
     <section className="about">
+      <Link to="/" className="about__back">
+      <ArrowLeft size={16} /> Back to analyzer
+      </Link>
       <h1>About this tool</h1>
       <p className="about__intro">
         The analyzer sends a request to a website, reads only the HTTP

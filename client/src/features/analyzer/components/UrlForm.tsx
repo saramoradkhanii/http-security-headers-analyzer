@@ -28,9 +28,8 @@ function UrlForm() {
           Analyze <ArrowRight size={18} />
         </button>
       </form>
-
       <p className="url-form__examples">
-        Try:{" "}
+        Try:
         <button
           type="button"
           className="url-form__example"
@@ -38,7 +37,6 @@ function UrlForm() {
         >
           https://github.com
         </button>
-        <span className="url-form__divider">|</span>
         <button
           type="button"
           className="url-form__example"
