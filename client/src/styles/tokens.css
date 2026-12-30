@@ -1,0 +1,71 @@
+:root {
+  /* Surfaces */
+  --color-bg: #f6f4eb;
+  --color-surface: #ffffff;
+
+  /* Brand */
+  --color-accent-light: #91c8e4;
+  --color-accent-mid: #749bc2;
+  --color-primary: #4682a9;
+  --color-primary-dark: #36698b;
+    --color-link: #36698b;
+  --color-highlight: rgba(145, 200, 228, 0.22);
+
+  /* Text */
+  --color-text: #1f3347;
+  --color-text-secondary: #5b6b7a;
+
+  /* Borders */
+  --color-border: rgba(116, 155, 194, 0.35);
+
+  /* Status: present */
+  --status-present-bg: #e3f1e7;
+  --status-present-text: #1e6b3a;
+  --status-present-bar: #5ba878;
+
+  /* Status: weak */
+  --status-weak-bg: #fbf0d9;
+  --status-weak-text: #8a5a00;
+  --status-weak-bar: #d9a441;
+
+  /* Status: missing */
+  --status-missing-bg: #f9e1e0;
+  --status-missing-text: #a32a2a;
+  --status-missing-bar: #d0625f;
+
+  /* Status: not applicable */
+  --status-na-bg: #e6eaef;
+  --status-na-text: #4a5968;
+  --status-na-bar: #9aa8b6;
+
+  /* Shape and fonts */
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --color-bg: #14202b;
+  --color-surface: #1b2b3a;
+  --color-primary: #3b7399;
+  --color-primary-dark: #2f6285;
+  --color-link: #91c8e4;
+  --color-highlight: rgba(145, 200, 228, 0.12);
+  --color-text: #e6eef5;
+  --color-text-secondary: #9fb0c0;
+  --color-border: rgba(116, 155, 194, 0.28);
+
+  --status-present-bg: #1d3a2a;
+  --status-present-text: #8fd3a6;
+  --status-weak-bg: #3e3319;
+  --status-weak-text: #f0c877;
+  --status-missing-bg: #442426;
+  --status-missing-text: #f2a4a2;
+  --status-na-bg: #263646;
+  --status-na-text: #b3c1cf;
+
+  color-scheme: dark;
+}

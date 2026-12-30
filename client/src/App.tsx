@@ -1,31 +1,26 @@
-
-import './App.css'
+import { Routes, Route, Navigate } from "react-router-dom";
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
+import HomePage from "./pages/HomePage";
+import AboutPage from "./pages/AboutPage";
+import "./App.css";
 
 function App() {
   return (
-    <main>
-      <header>
-        <h1>HTTP Security Headers Analyzer</h1>
-      </header>
-
-      <section className="hero">
-        <h2>Analyze Your Website Security</h2>
-        <p>
-          Check your website's HTTP security headers and identify
-          potential security weaknesses.
-        </p>
-
-        <form>
-          <input
-            type="url"
-            placeholder="https://example.com"
-            aria-label="Website URL"
-          />
-          <button type="submit">Analyze</button>
-        </form>
-      </section>
-    </main>
-  )
+    <>
+      <Header />
+      {/* محتوای اصلی صفحه */}
+      <main className="page">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
+      {/* فوتر بیرون از main است تا تمام عرض صفحه را بگیرد */}
+      <Footer />
+    </>
+  );
 }
 
-export default App
+export default App;
